@@ -15,5 +15,5 @@ Junior Backend Developer | Computers & AI student at Damietta University (class 
 A junior backend or internship role where I can learn and ship real features.
 
 ## Contact
-- Email: your-email@example.com
-- LinkedIn: add-your-link
+- Email: rashadbody12@gmail.com
+
