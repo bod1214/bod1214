@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Abdelrhman Mohamed 👋
 
-<!--
-**bod1214/bod1214** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Backend Developer | Computers & AI student at Damietta University (class of 2027) | Egypt, open to remote
 
-Here are some ideas to get you started:
+## What I work with
+- Node.js, Express
+- MySQL, REST APIs, JWT authentication
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I've built
+- **Clinic management SaaS** (freelance): booking, doctor management, notifications and a chatbot. Used by 3 clinics.
+- **[social-media-platform](https://github.com/bod1214/social-media-platform)**: REST API with Node.js, Express, MySQL and JWT auth.
+
+## Looking for
+A junior backend or internship role where I can learn and ship real features.
+
+## Contact
+- Email: your-email@example.com
+- LinkedIn: add-your-link
